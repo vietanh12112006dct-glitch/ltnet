@@ -1,0 +1,11 @@
+D:\QuanLyQuanGaRan\BLL\bin\Debug\BLL.dll
+D:\QuanLyQuanGaRan\BLL\bin\Debug\BLL.pdb
+D:\QuanLyQuanGaRan\BLL\bin\Debug\DAL.dll
+D:\QuanLyQuanGaRan\BLL\bin\Debug\DTO.dll
+D:\QuanLyQuanGaRan\BLL\bin\Debug\DAL.pdb
+D:\QuanLyQuanGaRan\BLL\bin\Debug\DTO.pdb
+D:\QuanLyQuanGaRan\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\QuanLyQuanGaRan\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\QuanLyQuanGaRan\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\QuanLyQuanGaRan\BLL\obj\Debug\BLL.dll
+D:\QuanLyQuanGaRan\BLL\obj\Debug\BLL.pdb

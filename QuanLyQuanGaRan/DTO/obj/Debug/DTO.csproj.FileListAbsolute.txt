@@ -1,0 +1,6 @@
+D:\QuanLyQuanGaRan\DTO\bin\Debug\DTO.dll
+D:\QuanLyQuanGaRan\DTO\bin\Debug\DTO.pdb
+D:\QuanLyQuanGaRan\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+D:\QuanLyQuanGaRan\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+D:\QuanLyQuanGaRan\DTO\obj\Debug\DTO.dll
+D:\QuanLyQuanGaRan\DTO\obj\Debug\DTO.pdb
